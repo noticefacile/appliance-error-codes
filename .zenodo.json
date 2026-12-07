@@ -1,0 +1,41 @@
+{
+  "upload_type": "dataset",
+  "title": "Open appliance error codes database",
+  "description": "<p>An open database of household appliance error codes (brand, appliance type, code, meaning, causes, recommended actions), extracted from the user manuals indexed by Notice Facile (https://www.notice-facile.com), a free library of more than 8 million user manuals.</p><p>Release 2: 13,281 rows from 8,809 source manuals, 9 brands (AEG, Electrolux, Candy, Siemens, Samsung, Bosch, Whirlpool, Beko, LG) and 6 appliance types (washing machine, dishwasher, tumble dryer, air conditioner, oven, microwave oven). Every row cites the manual page it comes from.</p><p>Method: LLM extraction from the FAQ attached to each manual, a second verification pass against the source passage, then rule-based filters. Manually measured error rate and validation samples are included in the repository. Files: CSV and JSON, schema in SCHEMA.md, validator in scripts/validate.py.</p><p>This is a convenience index, not a repair manual: always check the code in the manual of your exact model before acting.</p>",
+  "creators": [
+    {
+      "name": "Notice Facile"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "error codes",
+    "fault codes",
+    "household appliances",
+    "home appliances",
+    "washing machine",
+    "dishwasher",
+    "tumble dryer",
+    "user manuals",
+    "appliance repair",
+    "right to repair",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/noticefacile/appliance-error-codes",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.notice-facile.com",
+      "relation": "isDerivedFrom",
+      "resource_type": "other",
+      "scheme": "url"
+    }
+  ],
+  "version": "2.0.0"
+}
