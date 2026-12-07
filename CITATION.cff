@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Open appliance error codes database"
+type: dataset
+authors:
+  - name: "Notice Facile"
+    website: "https://www.notice-facile.com"
+    email: "valentin@notice-facile.com"
+date-released: 2026-12-07
+license: CC-BY-4.0
+url: "https://www.notice-facile.com"
+repository-code: "https://github.com/notice-facile/appliance-error-codes"
+keywords: [error codes, home appliances, washing machine, dishwasher, open data]

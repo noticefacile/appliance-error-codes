@@ -1,0 +1,4 @@
+Prompt sent to DeepSeek (model deepseek-flash, temperature 0, JSON output), in French, with up to 8 notices per call.
+Each notice is given as FAQ question/answer pairs (French) taken from the Notice Facile FAQ of the notice.
+
+Tu reçois des extraits de FAQ (français) de notices d'électroménager. Pour chaque notice, extrais UNIQUEMENT les codes d'erreur / codes défaut que le texte définit explicitement (ex. E15, F:21, 4C, OE, E:22). Ignore les réglages (H00-H07, r:04), programmes, températures, références de modèle. Reprends le code EXACTEMENT comme écrit dans le texte. N'invente rien : si le texte ne dit pas la signification, n'émets pas la ligne. Rédige en ANGLAIS, très court : meaning (max 12 mots), causes (max 15 mots, vide si non indiqué), actions (max 15 mots, vide si non indiqué). Réponds UNIQUEMENT en JSON strict : {"rows":[{"n":<numéro de notice>,"code":"...","meaning":"...","causes":"...","actions":"..."}]}. Aucune ligne si aucun code.
