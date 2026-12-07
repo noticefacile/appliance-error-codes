@@ -1,5 +1,7 @@
 # Open appliance error codes
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24956809.svg)](https://doi.org/10.5281/zenodo.24956809)
+
 An open database of home appliance error codes (brand, appliance type, code, meaning, causes, recommended actions),
 extracted from the user manuals indexed by [Notice Facile](https://www.notice-facile.com).
 **Every row cites the notice page it comes from.** Licence: CC BY 4.0, attribution "Notice Facile, notice-facile.com".
@@ -60,3 +62,9 @@ Reading: 1 error in 200 randomly drawn rows of the final data, i.e. **0.5% (95% 
 
 CC BY 4.0, see `LICENSE` and `CITATION.cff`. Attribution: "Notice Facile, notice-facile.com" with a link to https://www.notice-facile.com.
 Corrections: valentin@notice-facile.com (include the `source_url` and the code).
+
+### How to cite
+
+Notice Facile (2026). *Open appliance error codes database* (version 2.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24956809
+
+This DOI always points to the latest version; the DOI of version 2.0.0 is https://doi.org/10.5281/zenodo.24956810.

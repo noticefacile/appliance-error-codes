@@ -8,6 +8,15 @@ authors:
     email: "valentin@notice-facile.com"
 date-released: 2026-12-07
 license: CC-BY-4.0
+version: "2.0.0"
+doi: "10.5281/zenodo.24956809"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24956809"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.24956810"
+    description: "Version 2.0.0"
 url: "https://www.notice-facile.com"
 repository-code: "https://github.com/noticefacile/appliance-error-codes"
 keywords: [error codes, home appliances, washing machine, dishwasher, open data]
