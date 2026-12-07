@@ -37,15 +37,17 @@ Each sample was drawn at random (fixed seed) and checked by hand against the sou
 | sample | rows | errors | error rate | 95% Wilson interval |
 |---|---|---|---|---|
 | release 1 (`manual_check_30.csv`) | 30 | 2 | 6.7% | 1.9% to 21.3% |
-| **release 2, final data (`manual_check_50_v2.csv`)** | **50** | **0** | **0% (point estimate)** | **0% to 7.1%** |
+| release 2, final data, sample 1 (`manual_check_50_v2.csv`) | 50 | 0 | 0% | 0% to 7.1% |
+| release 2, final data, sample 2 (`manual_check_150_v3.csv`, no rule changed since sample 1) | 150 | 1 | 0.7% | 0.1% to 3.7% |
+| **release 2, final data, cumulated** | **200** | **1** | **0.5%** | **0.09% to 2.8%** |
 
 Development samples (`manual_check_dev_samples.csv`): sample A (50 rows, after pass 2 only) had 3 errors (a placeholder, a bare digit, a reminder); sample B (50 rows, after the first rules) had 2 errors (family or range statements). Each error led to a rule in step 4, so A and B are NOT valid estimates of the final data. Only the sample `C_final` was drawn after the last rule and was not used to design any rule.
 
-Reading: 0 errors in 50 does not prove an error rate under 2%. With 50 rows the upper bound of the interval is 7.1%; showing "under 2%" would need about 190 rows with 0 errors. Before the rules, the measured rate was 4 to 6% (A: 3/50, B: 2/50); the rules target exactly those error types, so the true rate of this release is probably between 1% and 3%, not measured precisely.
+Reading: 1 error in 200 randomly drawn rows of the final data, i.e. **0.5% (95% Wilson interval 0.09% to 2.8%)**. The point estimate is under 2%, but the upper bound of the interval is 2.8%: the sample is large enough to say the rate is very probably below 3%, not to prove it is below 2%. The single error (sample 2) is a meaning the passage only states with a hedge ("generally ... can signal"). One more borderline row was counted correct because it matches the FAQ text although that text is imprecise (counting it as an error gives 2/200, 1.0%, interval 0.3% to 3.6%). Before the rules, the measured rate was 4 to 6% (A: 3/50, B: 2/50); the rules target exactly those error types.
 
 ## Limitations
 
-- **The check compares each row with the FAQ text stored for the notice, not systematically with the original PDF.** That FAQ is itself machine-generated from the notice. For the 50 final-sample rows, the PDF was searched: 36 notices are scans without text layer (not checkable), 5 PDFs confirmed the code and meaning, 9 did not contain the code in their extracted text (inconclusive). No contradiction was found, but the real error rate relative to the PDF may be higher than relative to the FAQ.
+- **The check compares each row with the FAQ text stored for the notice, not systematically with the original PDF.** That FAQ is itself machine-generated from the notice. For the 200 final-sample rows, the PDF was searched: 133 notices are scans without text layer (not checkable), 35 PDFs confirmed the code and meaning, 32 did not contain the code in their extracted text (inconclusive). No contradiction was found, but the real error rate relative to the PDF may be higher than relative to the FAQ.
 - The second pass is an LLM judging an LLM's work from the same passage: correlated mistakes are possible (the judge accepts an imprecise meaning that the passage states loosely).
 - The same code means different things on different ranges (E10, E20, E1 are very common and not universal).
 - Some meanings are stated in the passage as an example or with "generally"; they are kept when the passage ties the meaning to that code.
