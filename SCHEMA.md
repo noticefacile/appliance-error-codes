@@ -14,9 +14,11 @@ One row = one error code defined in one Notice Facile notice (one source notice,
 | `recommended_actions` | string | Actions recommended by the notice; empty when the notice does not state any |
 | `source_url` | URL | Page of the source notice on notice-facile.com (`/notice/<id>/<slug>`; the site redirects to the canonical slug) |
 | `source_language` | string | Language of the source text (`fr`) |
+| `confidence` | number | Confidence (0.85 to 1.00) given by the second-pass check that the passage explicitly states this meaning for this code. Rows below 0.85 were removed. It is a model score, not a probability of correctness |
+| `models` | string | Model(s) of the source notice, as listed on notice-facile.com. Use it to tell apart the meanings of the same code on different ranges |
 
 Rules enforced by `scripts/validate.py`: required columns non empty, known appliance type, valid source URL,
-code of 8 characters at most, short fact fields, no duplicate (source URL, code), JSON identical to CSV.
+code of 8 characters at most, `confidence` between 0.85 and 1, `models` non empty, short fact fields, no duplicate (source URL, code), JSON identical to CSV.
 
 The same code can have different meanings for different brands, product ranges and even models (E10 or E20 do not mean the same
 on every machine): always read a row together with its `brand`, `model` and `source_url`.
